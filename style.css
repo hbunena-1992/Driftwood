@@ -1,0 +1,363 @@
+/* Core Global Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #fbfcfb;
+    color: #2b3a30;
+    line-height: 1.8; /* Added more space between text sentences */
+}
+
+/* Beautiful Modern Header Navigation */
+header {
+    background-color: rgba(18, 43, 27, 0.95);
+    backdrop-filter: blur(10px);
+    color: white;
+    padding: 24px 5%; /* Increased padding */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.logo span {
+    color: #00cc66;
+}
+
+nav a {
+    color: #e0e6e2;
+    text-decoration: none;
+    margin-left: 30px; /* More space between nav text links */
+    font-weight: 500;
+    font-size: 16px;
+    transition: color 0.2s;
+}
+
+nav a:hover {
+    color: #00cc66;
+}
+
+/* Eye-Catching Hero Section */
+.hero {
+    background: linear-gradient(rgba(10, 25, 16, 0.55), rgba(10, 25, 16, 0.7)), 
+                url('https://unsplash.com') no-repeat center center/cover;
+    height: 85vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 0 20px;
+}
+
+.badge {
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-block;
+    margin-bottom: 25px; /* Added spacing underneath badge */
+}
+
+.hero-content h1 {
+    font-size: 54px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px; /* Added spacing underneath header text */
+    letter-spacing: -1px;
+}
+
+.hero-content p {
+    font-size: 21px;
+    margin-bottom: 45px; /* Huge spacing layout push before button */
+    color: #e0ede4;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Super Punchy Buttons with Borders & Extra Room */
+.btn {
+    background-color: #122b1b;
+    color: #00cc66;
+    padding: 16px 32px; /* Bigger button size */
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    
+    /* Solid High-Visibility Outline Borders */
+    border: 3px solid #00cc66; 
+}
+
+.btn-glow:hover {
+    transform: translateY(-4px);
+    background-color: #00cc66;
+    color: #122b1b;
+    border-color: #00ff7f; /* Border changes color on hover */
+    box-shadow: 0 8px 25px rgba(0, 255, 127, 0.45);
+}
+
+.btn-block {
+    width: 100%;
+    text-align: center;
+    margin-top: 15px; /* Added separation from fields */
+}
+
+/* Sections Structure Layouts */
+.container {
+    padding: 100px 5%; /* Increased padding between sections */
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.section-tag {
+    color: #00cc66;
+    font-weight: 700;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 12px; /* Extra room below the tag text */
+}
+
+.container h2 {
+    font-size: 38px;
+    font-weight: 800;
+    color: #122b1b;
+    margin-bottom: 50px; /* Extra spacing layout room after main headers */
+    letter-spacing: -0.5px;
+}
+
+.dark-bg {
+    background-color: #f2f5f3;
+    max-width: 100%;
+}
+
+.border-top {
+    border-top: 1px solid #e1e6e2;
+}
+
+/* Split Column Grids */
+.info-grid {
+    display: flex;
+    gap: 40px; /* More spacing gap between info cards */
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.info-card {
+    background: white;
+    padding: 40px; /* Increased interior spacing room */
+    border-radius: 12px;
+    flex: 1 1 450px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+}
+
+.highlight-card {
+    background: #122b1b;
+    color: white;
+}
+
+.highlight-card h3 {
+    color: #00cc66 !important;
+}
+
+.info-card h3 {
+    font-size: 24px;
+    margin-bottom: 25px; /* Increased room below mini headings */
+    color: #122b1b;
+}
+
+/* Amenities & Table Layouts */
+.amenities-list {
+    list-style: none;
+}
+
+.amenities-list li {
+    padding: 14px 0; /* More spacing room for list elements */
+    border-bottom: 1px solid #f0f0f0;
+    font-weight: 500;
+}
+
+.hours-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.hours-table td {
+    padding: 14px 0; /* Extra row height room for information table */
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    font-weight: 500;
+}
+
+/* Modernized Cards Grid */
+.card-grid {
+    display: flex;
+    gap: 40px; /* Enhanced space between resort room modules */
+    flex-wrap: wrap;
+}
+
+.card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    flex: 1 1 450px;
+    text-align: left;
+    position: relative;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img {
+    height: 300px; /* Made images slightly larger */
+    background-size: cover;
+    background-position: center;
+}
+
+.waterfront-img { background-image: url('https://unsplash.com'); }
+.garden-img { background-image: url('https://unsplash.com'); }
+
+.card-body {
+    padding: 35px; /* Extra interior room inside descriptions */
+}
+
+.price-tag {
+    background: #e6f9f0;
+    color: #00994d;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 20px; /* Spacing layout gap below pricing badges */
+}
+
+.card h3 {
+    font-size: 26px;
+    margin-bottom: 15px; /* Extra text padding gap */
+}
+
+.card p {
+    color: #55665c;
+    line-height: 1.7;
+    margin-bottom: 25px; /* Added spacing separation before baseline attributes */
+}
+
+.specs {
+    font-size: 14px;
+    font-weight: 600;
+    color: #88998e;
+    border-top: 1px solid #f0f2f0;
+    padding-top: 20px;
+}
+
+/* Modern Styled Forms */
+.modern-form {
+    background: white;
+    padding: 45px; /* Made the form background frame feel spacious */
+    border-radius: 14px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.compact-form {
+    flex: 1 1 400px;
+    margin: 0;
+}
+
+.contact-details {
+    flex: 1 1 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.contact-details h3 { font-size: 26px; margin-bottom: 20px; }
+.contact-details p { margin-bottom: 18px; font-weight: 500; color: #4a5c50;}
+
+.form-row {
+    display: flex;
+    gap: 25px; /* Increased separation spaces between input blocks */
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.form-row > div {
+    flex: 1;
+    min-width: 250px;
+}
+
+label {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 10px; /* Pushed the text field lower below the label text */
+    color: #122b1b;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 14px; /* More padding inside text inputs for comfortable typing */
+    border: 2px solid #e1e6e2;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fbfcfb;
+    margin-bottom: 10px; /* Room space behind inputs */
+    transition: border-color 0.2s;
+}
+
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #00cc66;
+}
+
+/* Alert Boxes Hidden by Default */
+.alert-box {
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    display: none;
+    text-align: center;
+}
+
+.success-alert { background: #e6f9f0; color: #00994d; border: 2px solid #b3eed3; }
+.info-alert { background: #e6f2ff; color: #0066cc; border: 2px solid #b3d7ff; }
+
+/* Simple Footer */
+footer {
+    background-color: #0a1910;
+    color: #617568;
+    padding: 40px; /* Enhanced space layout */
+    text-align: center;
+    font-size: 15px;
+    font-weight: 500;
+}

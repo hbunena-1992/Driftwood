@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Driftwood Resort | Verified Alotau Stay</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Clean Centered Navigation -->
+    <header>
+        <!-- Large Modernized Brand Title Block -->
+        <div class="logo">
+            <span class="palm-emoji">🌴</span> Driftwood <span class="accent-text">Resort</span>
+        </div>
+        
+        <!-- Levelled Nav Button Row -->
+        <nav class="nav-links-row">
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#bungalows">Bungalows</a>
+            <a href="#booking">Book Now</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+
+    <!-- Glowing Hero Banner -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <span class="badge">Boutique Waterfront Escape in Milne Bay</span>
+            <h1>Discover Pure Paradise</h1>
+            <p>Relax in 11 exclusive private bungalows hidden along a stunning tropical bay.</p>
+            <a href="#booking" class="btn btn-glow">Book Your Retreat</a>
+        </div>
+    </section>
+
+    <!-- Core Services & Info Section -->
+    <section id="services" class="container">
+        <span class="section-tag">What We Offer</span>
+        <h2>Resort Experiences & Hours</h2>
+        
+        <div class="info-grid">
+            <!-- Services Card -->
+            <div class="info-card">
+                <h3>Our Guest Services</h3>
+                <ul class="amenities-list">
+                    <li>🛶 Free Waterfront Kayak Rentals</li>
+                    <li>🍹 Private Jetty Patio Restaurant & Bar</li>
+                    <li>🚐 Airport Shuttle Transfers on Request</li>
+                    <li>🎒 Island Hopping & Cultural Village Tours</li>
+                    <li>📶 Wireless Internet Access Available</li>
+                </ul>
+            </div>
+
+            <!-- Hours Card -->
+            <div class="info-card highlight-card">
+                <h3>Resort Operating Hours</h3>
+                <table class="hours-table">
+                    <tr><td>Front Desk / Reception</td><td>24 Hours / 7 Days</td></tr>
+                    <tr><td>Check-In Time</td><td>From 2:00 PM</td></tr>
+                    <tr><td>Check-Out Time</td><td>By 10:00 AM</td></tr>
+                    <tr><td>Jetty Dinning</td><td>6:00 AM - 10:00 PM</td></tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Deep-Dive Bungalow Selection -->
+    <section id="bungalows" class="container dark-bg">
+        <span class="section-tag">Luxury Accommodation</span>
+        <h2>Explore Our Bungalows</h2>
+        
+        <div class="card-grid">
+            <!-- Room 1 -->
+            <div class="card">
+                <div class="card-img waterfront-img"></div>
+                <div class="card-body">
+                    <span class="price-tag">Waterfront View</span>
+                    <h3>Premium Waterfront Bungalow</h3>
+                    <p>Built directly over the calm bay waves. Features an oversized Rosewood veranda decking, luxury double bedding configuration, hot water private ensuite, and air conditioning options.</p>
+                    <div class="specs">🪵 Rosewood Details | 👥 Extra Spacious Deck</div>
+                </div>
+            </div>
+
+            <!-- Room 2 -->
+            <div class="card">
+                <div class="card-img garden-img"></div>
+                <div class="card-body">
+                    <span class="price-tag">Tropical Setting</span>
+                    <h3>Deluxe Garden Bungalow</h3>
+                    <p>Tucked away inside peaceful green tropical rainforest plants. Includes beautiful private furnished balcony patio layout, premium double bedding, and beautiful interior finishing accents.</p>
+                    <div class="specs">🌿 Rainforest Cove | 👥 Fully Private Space</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Engine Section -->
+    <section id="booking" class="container">
+        <span class="section-tag">Reservation Desk</span>
+        <h2>Secure Your Dates</h2>
+        <form class="modern-form" onsubmit="handleBooking(event)">
+            <div class="form-row">
+                <div>
+                    <label>Full Name</label>
+                    <input type="text" id="guestName" required placeholder="Your full name">
+                </div>
+                <div>
+                    <label>Bungalow Option</label>
+                    <select id="roomType">
+                        <option value="Premium Waterfront Bungalow">Premium Waterfront Bungalow</option>
+                        <option value="Deluxe Garden Bungalow">Deluxe Garden Bungalow</option>
+                    </select>
+                </div>
+            </div>
+            <div class="form-row">
+                <div>
+                    <label>Arrival Date</label>
+                    <input type="date" id="checkIn" required>
+                </div>
+                <div>
+                    <label>Departure Date</label>
+                    <input type="date" id="checkOut" required>
+                </div>
+            </div>
+            <button type="submit" class="btn btn-block btn-glow">Check Live Availability</button>
+        </form>
+        <div id="bookingMessage" class="alert-box success-alert"></div>
+    </section>
+
+    <!-- Verified Contact Us Section -->
+    <section id="contact" class="container dark-bg border-top">
+        <span class="section-tag">Get In Touch</span>
+        <h2>Connect With Our Office</h2>
+        <div class="info-grid">
+            <div class="contact-details">
+                <h3>Contact Info</h3>
+                <p>📍 P.O. Box 295, Alotau, Milne Bay Province, Papua New Guinea</p>
+                <p>📞 Phone: +675 7373 4288</p>
+                <p>✉️ Email: reservations@driftwoodresortpng.com</p>
+                <p>💬 Reach out for custom wedding bookings or adventure tour inquiries!</p>
+            </div>
+            <form class="modern-form compact-form" onsubmit="handleContact(event)">
+                <label>Email Address</label>
+                <input type="email" id="contactEmail" required placeholder="name@domain.com">
+                <label>Message</label>
+                <textarea id="contactMessage" rows="4" required placeholder="How can we help you?"></textarea>
+                <button type="submit" class="btn btn-glow">Send Message</button>
+            </form>
+        </div>
+        <div id="contactSuccess" class="alert-box info-alert"></div>
+    </section>
+
+    <!-- Bottom Modern Footer -->
+    <footer>
+        <p>© 2026 Driftwood Resort, Alotau, Papua New Guinea. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
